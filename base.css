@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  color-scheme: light;
+  --background: #fff8e9;
+  --foreground: #173d32;
+  --surface: #fffdf7;
+  --surface-foreground: #173d32;
+  --sidebar: #f2ead8;
+  --sidebar-foreground: #173d32;
+  --card: #fffdf7;
+  --card-foreground: #173d32;
+  --popup: #fffdf7;
+  --popup-foreground: #173d32;
+  --primary: #c9363d;
+  --primary-foreground: #fffaf0;
+  --secondary: #17634b;
+  --secondary-foreground: #fffaf0;
+  --accent: #e9b94f;
+  --accent-foreground: #3c2b12;
+  --muted: #eee6d5;
+  --muted-foreground: #6b7466;
+  --success: #26784e;
+  --success-foreground: #ffffff;
+  --error: #b72d36;
+  --error-foreground: #ffffff;
+  --warning: #b87916;
+  --warning-foreground: #ffffff;
+  --info: #326c91;
+  --info-foreground: #ffffff;
+  --info-hover: #285a7a;
+  --info-active: #204866;
+  --border: #dfd3bb;
+  --font-family-base: 'DM Sans', sans-serif;
+  --font-family-display: 'Bricolage Grotesque', sans-serif;
+  --font-family-monospace: ui-monospace, SFMono-Regular, monospace;
+  --font-family-cursive: cursive;
+  --shadow: 4px 4px 0 #173d32;
+  --shadow-md: 7px 7px 0 #173d32;
+  --shadow-lg: 10px 10px 0 #173d32;
+  --shadow-focus: 0 0 0 3px #e9b94f;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-md: 22px;
+  --radius-lg: 30px;
+  --radius-full: 9999px;
+  --animation-duration-fast: 140ms;
+  --animation-duration-normal: 260ms;
+  --animation-duration-slow: 520ms;
+  --chart-color-1: #c9363d;
+  --chart-color-2: #17634b;
+  --chart-color-3: #e9b94f;
+  --chart-color-4: #326c91;
+  --chart-color-5: #8b5b91;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #102b25;
+  --foreground: #fff4df;
+  --surface: #193a31;
+  --surface-foreground: #fff4df;
+  --sidebar: #142f29;
+  --sidebar-foreground: #fff4df;
+  --card: #1c4035;
+  --card-foreground: #fff4df;
+  --popup: #21483b;
+  --popup-foreground: #fff4df;
+  --primary: #ed6264;
+  --primary-foreground: #2b1714;
+  --secondary: #4b9b72;
+  --secondary-foreground: #102b25;
+  --accent: #efc45f;
+  --accent-foreground: #38290e;
+  --muted: #29483e;
+  --muted-foreground: #c1cbbd;
+  --success: #56a979;
+  --success-foreground: #102b25;
+  --error: #ed6264;
+  --error-foreground: #2b1714;
+  --warning: #e5ad49;
+  --warning-foreground: #2b2110;
+  --info: #72a9c9;
+  --info-foreground: #102b25;
+  --info-hover: #8bbbd5;
+  --info-active: #a5cbe0;
+  --border: #416052;
+  --shadow: 4px 4px 0 #071b17;
+  --shadow-md: 7px 7px 0 #071b17;
+  --shadow-lg: 10px 10px 0 #071b17;
+  --shadow-focus: 0 0 0 3px #efc45f;
+}
